@@ -1,0 +1,3 @@
+/home/y_hang/Scara/EziServoStarter/build/CMakeFiles/ezi_servo_test.dir
+/home/y_hang/Scara/EziServoStarter/build/CMakeFiles/edit_cache.dir
+/home/y_hang/Scara/EziServoStarter/build/CMakeFiles/rebuild_cache.dir

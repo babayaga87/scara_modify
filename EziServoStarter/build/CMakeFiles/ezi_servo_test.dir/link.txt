@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/ezi_servo_test.dir/src/main.cpp.o CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o -o ezi_servo_test  -Wl,-rpath,/home/y_hang/Scara/EziServoStarter/lib /home/y_hang/Scara/EziServoStarter/lib/libEziMOTIONPlusR.so 
