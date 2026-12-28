@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/y_hang/Scara/EziServoStarter/include
+CXX_INCLUDES = -I/home/tgiah/scara_modify/EziServoStarter/include
 
 CXX_FLAGS = -std=gnu++17
 

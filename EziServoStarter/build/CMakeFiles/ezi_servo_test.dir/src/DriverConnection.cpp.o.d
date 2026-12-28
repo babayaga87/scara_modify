@@ -1,7 +1,7 @@
 CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o: \
- /home/y_hang/Scara/EziServoStarter/src/DriverConnection.cpp \
+ /home/tgiah/scara_modify/EziServoStarter/src/DriverConnection.cpp \
  /usr/include/stdc-predef.h \
- /home/y_hang/Scara/EziServoStarter/include/DriverConnection.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/DriverConnection.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -116,7 +116,7 @@ CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o: \
  /usr/include/c++/13/bits/memory_resource.h /usr/include/c++/13/cstddef \
  /usr/include/c++/13/bits/uses_allocator.h \
  /usr/include/c++/13/bits/uses_allocator_args.h /usr/include/c++/13/tuple \
- /home/y_hang/Scara/EziServoStarter/include/../lib/FAS_EziMOTIONPlusR.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/FAS_EziMOTIONPlusR.h \
  /usr/include/c++/13/codecvt /usr/include/c++/13/bits/locale_classes.h \
  /usr/include/c++/13/ext/atomicity.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
@@ -154,27 +154,27 @@ CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o: \
  /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
  /usr/include/libintl.h /usr/include/c++/13/bits/locale_facets_nonio.tcc \
  /usr/include/c++/13/bits/locale_conv.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/ReturnCodes_Define.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/ReturnCodes_Define.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_DEFINE.h \
  /usr/include/c++/13/stdlib.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSERVO_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSERVO_ADC_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSERVO_ALL_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSERVO_ALL_ABS_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSERVO_mini_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSTEP_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSTEP_ALL_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSTEP_mini_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziMotionLink_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziMotionLink2_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSERVO2_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_SSERVO_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSERVO2_86_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSERVO2_TO_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSTEP2_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSERVO_ALL_28_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/MOTION_EziSERVO_ALL_28_V2_DEFINE.h \
- /home/y_hang/Scara/EziServoStarter/include/../lib/COMM_Define.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSERVO_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSERVO_ADC_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSERVO_ALL_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSERVO_ALL_ABS_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSERVO_mini_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSTEP_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSTEP_ALL_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSTEP_mini_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziMotionLink_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziMotionLink2_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSERVO2_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_SSERVO_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSERVO2_86_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSERVO2_TO_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSTEP2_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSERVO_ALL_28_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/MOTION_EziSERVO_ALL_28_V2_DEFINE.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/../lib/COMM_Define.h \
  /usr/include/c++/13/iostream /usr/include/c++/13/ostream \
  /usr/include/c++/13/ios /usr/include/c++/13/bits/basic_ios.h \
  /usr/include/c++/13/bits/basic_ios.tcc \

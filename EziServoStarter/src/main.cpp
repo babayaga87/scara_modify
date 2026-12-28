@@ -1,4 +1,5 @@
 #include "DriverConnection.h"
+#include <array>
 #include <iostream>
 #include <string>
 #include <algorithm>
@@ -8,13 +9,33 @@
 #include <atomic>
 #include <mutex>
 #include <chrono>
+#include <sstream>
+
+#if defined(AXIS_1)
+constexpr size_t AXIS_COUNT = 1;
+#elif defined(AXIS_2)
+constexpr size_t AXIS_COUNT = 2;
+#elif defined(AXIS_3)
+constexpr size_t AXIS_COUNT = 3;
+#elif defined(AXIS_5)
+constexpr size_t AXIS_COUNT = 5;
+#elif defined(AXIS_6)
+constexpr size_t AXIS_COUNT = 6;
+#else
+#error "Build with AXIS_1, AXIS_2, AXIS_3, AXIS_5, or AXIS_6"
+#endif
 
 int main()
 {
+    constexpr unsigned int kFixedMoveSpeed = 100000;
     const wchar_t* sPort = L"ttyUSB0";
     unsigned int dwBaudRate = 115200;
     int nPortID = 0;
     unsigned char iSlaveNo = 0;
+    std::array<unsigned char, AXIS_COUNT> slaveNumbers{};
+    for (size_t axis = 0; axis < AXIS_COUNT; ++axis) {
+        slaveNumbers[axis] = static_cast<unsigned char>(axis);
+    }
 
     // Connect and show drive info via helper
     Driver_Connection(sPort, dwBaudRate, nPortID, iSlaveNo);
@@ -90,6 +111,8 @@ int main()
     std::cout << "stop: stop recoring"<<std::endl;
     std::cout << "clear: clear buffer"<<std::endl;
     std::cout << "go: go with position in buffer (Only work in servo on)"<<std::endl;
+    std::cout << "mov <position> [position2 ...]: move " << AXIS_COUNT
+              << " motors at fixed speed " << kFixedMoveSpeed << std::endl;
     std::cout << "go pos: go through items saved in position table (Only work in servo on)"<<std::endl;
     std::cout << "postable: save record to position table"<<std::endl;
     std::cout << "print table: print position table"<<std::endl;
@@ -104,12 +127,20 @@ int main()
 
         if (cmd == "on")
         {
-            if (!ServoOn(nPortID, iSlaveNo))
+            bool allOk = true;
+            for (unsigned char slaveNo : slaveNumbers) {
+                allOk = ServoOn(nPortID, slaveNo) && allOk;
+            }
+            if (!allOk)
                 printf("ServoOn failed.\n");
         }
         else if (cmd == "off")
         {
-            if (!ServoOff(nPortID, iSlaveNo))
+            bool allOk = true;
+            for (unsigned char slaveNo : slaveNumbers) {
+                allOk = ServoOff(nPortID, slaveNo) && allOk;
+            }
+            if (!allOk)
                 printf("ServoOff failed.\n");
         }
         else if (cmd == "home")
@@ -167,6 +198,141 @@ int main()
             recorded_positions.clear();
             recorded_velocities.clear();
             std::cout << "Cleared recorded positions." << std::endl;
+        }
+        else if (cmd.rfind("mov ", 0) == 0)
+        {
+            std::istringstream input(cmd);
+            std::string command;
+            input >> command;
+            std::vector<int> targets;
+            std::string positionText;
+            auto parsePosition = [](const std::string& text, int& position) {
+                std::istringstream parser(text);
+                std::string trailing;
+                parser >> position;
+                return bool(parser) && !(parser >> trailing);
+            };
+
+            while (input >> positionText)
+            {
+                int position = 0;
+                if (!parsePosition(positionText, position))
+                {
+                    targets.clear();
+                    break;
+                }
+                targets.push_back(position);
+            }
+
+            if (command != "mov" || targets.empty() ||
+                (targets.size() != 1 && targets.size() != AXIS_COUNT))
+            {
+                std::cout << "Usage: mov <position> [position2 ...]." << std::endl;
+                continue;
+            }
+
+            if (targets.size() == 1)
+            {
+                targets.resize(AXIS_COUNT, targets.front());
+            }
+
+            std::array<EZISERVO_AXISSTATUS, AXIS_COUNT> statuses{};
+            bool statusOk = true;
+            for (size_t axis = 0; axis < AXIS_COUNT; ++axis)
+            {
+                if (FAS_GetAxisStatus(nPortID, slaveNumbers[axis],
+                                      &(statuses[axis].dwValue)) != FMM_OK)
+                {
+                    statusOk = false;
+                }
+            }
+            if (!statusOk)
+            {
+                printf("Function(FAS_GetAxisStatus) failed.\n");
+                continue;
+            }
+
+            bool allServoOn = true;
+            for (const EZISERVO_AXISSTATUS& status : statuses)
+            {
+                if (!status.FFLAG_SERVOON)
+                {
+                    allServoOn = false;
+                }
+            }
+            if (!allServoOn)
+            {
+                std::cout << "One or more servos are OFF. Run 'on' before moving."
+                          << std::endl;
+                continue;
+            }
+
+            bool commandOk = true;
+            for (size_t axis = 0; axis < AXIS_COUNT; ++axis)
+            {
+                if (FAS_MoveSingleAxisAbsPos(nPortID, slaveNumbers[axis],
+                                             targets[axis], kFixedMoveSpeed) != FMM_OK)
+                {
+                    printf("Motor %zu move to %d failed.\n", axis + 1, targets[axis]);
+                    commandOk = false;
+                }
+            }
+            if (!commandOk)
+            {
+                continue;
+            }
+
+            do {
+                std::this_thread::sleep_for(std::chrono::milliseconds(10));
+                bool waitOk = true;
+                for (size_t axis = 0; axis < AXIS_COUNT; ++axis)
+                {
+                    if (FAS_GetAxisStatus(nPortID, slaveNumbers[axis],
+                                          &(statuses[axis].dwValue)) != FMM_OK)
+                    {
+                        waitOk = false;
+                    }
+                }
+                if (!waitOk)
+                {
+                    printf("Function(FAS_GetAxisStatus) failed while waiting.\n");
+                    break;
+                }
+                bool anyMoving = false;
+                for (const EZISERVO_AXISSTATUS& status : statuses)
+                {
+                    anyMoving = anyMoving || status.FFLAG_MOTIONING;
+                }
+                if (!anyMoving)
+                {
+                    break;
+                }
+            } while (true);
+
+            std::array<int, AXIS_COUNT> actualPositions{};
+            bool positionOk = true;
+            for (size_t axis = 0; axis < AXIS_COUNT; ++axis)
+            {
+                if (FAS_GetActualPos(nPortID, slaveNumbers[axis],
+                                     &actualPositions[axis]) != FMM_OK)
+                {
+                    positionOk = false;
+                }
+            }
+            if (positionOk)
+            {
+                std::cout << "Move complete.";
+                for (size_t axis = 0; axis < AXIS_COUNT; ++axis)
+                {
+                    std::cout << " Motor " << axis + 1 << " = "
+                              << actualPositions[axis];
+                }
+                std::cout << std::endl;
+            }
+            else
+            {
+                std::cout << "Move complete." << std::endl;
+            }
         }
         else if (cmd == "go")
         {
@@ -373,7 +539,7 @@ int main()
         }
         else
         {
-            std::cout << "Unknown command. Use 'on', 'off', 'home', 'record', 'stop', 'clear', 'go', 'go pos', 'postable', 'print table', or 'q'." << std::endl;
+            std::cout << "Unknown command. Use 'on', 'off', 'home', 'record', 'stop', 'clear', 'mov <position> [position2 ...]', 'go', 'go pos', 'postable', 'print table', or 'q'." << std::endl;
         }
     }
     if (recording.load()) {

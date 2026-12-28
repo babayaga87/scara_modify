@@ -8,9 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/y_hang/Scara/EziServoStarter/src/DriverConnection.cpp" "CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o" "gcc" "CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o.d"
-  "/home/y_hang/Scara/EziServoStarter/src/main.cpp" "CMakeFiles/ezi_servo_test.dir/src/main.cpp.o" "gcc" "CMakeFiles/ezi_servo_test.dir/src/main.cpp.o.d"
-  "/home/y_hang/Scara/EziServoStarter/src/serial_controller.cpp" "CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o" "gcc" "CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o.d"
+  "/home/tgiah/scara_modify/EziServoStarter/src/DriverConnection.cpp" "CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o" "gcc" "CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o.d"
+  "/home/tgiah/scara_modify/EziServoStarter/src/main.cpp" "CMakeFiles/ezi_servo_test.dir/src/main.cpp.o" "gcc" "CMakeFiles/ezi_servo_test.dir/src/main.cpp.o.d"
+  "/home/tgiah/scara_modify/EziServoStarter/src/serial_controller.cpp" "CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o" "gcc" "CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

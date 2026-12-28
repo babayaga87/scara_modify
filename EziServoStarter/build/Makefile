@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/y_hang/Scara/EziServoStarter
+CMAKE_SOURCE_DIR = /home/tgiah/scara_modify/EziServoStarter
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/y_hang/Scara/EziServoStarter/build
+CMAKE_BINARY_DIR = /home/tgiah/scara_modify/EziServoStarter/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/y_hang/Scara/EziServoStarter/build/CMakeFiles /home/y_hang/Scara/EziServoStarter/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/tgiah/scara_modify/EziServoStarter/build/CMakeFiles /home/tgiah/scara_modify/EziServoStarter/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/y_hang/Scara/EziServoStarter/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/tgiah/scara_modify/EziServoStarter/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -128,6 +128,19 @@ ezi_servo_test: cmake_check_build_system
 ezi_servo_test/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ezi_servo_test.dir/build.make CMakeFiles/ezi_servo_test.dir/build
 .PHONY : ezi_servo_test/fast
+
+#=============================================================================
+# Target rules for targets named serial_port_test
+
+# Build rule for target.
+serial_port_test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 serial_port_test
+.PHONY : serial_port_test
+
+# fast build rule for target.
+serial_port_test/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/serial_port_test.dir/build.make CMakeFiles/serial_port_test.dir/build
+.PHONY : serial_port_test/fast
 
 src/DriverConnection.o: src/DriverConnection.cpp.o
 .PHONY : src/DriverConnection.o
@@ -183,6 +196,7 @@ src/serial_controller.o: src/serial_controller.cpp.o
 # target to build an object file
 src/serial_controller.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ezi_servo_test.dir/build.make CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/serial_port_test.dir/build.make CMakeFiles/serial_port_test.dir/src/serial_controller.cpp.o
 .PHONY : src/serial_controller.cpp.o
 
 src/serial_controller.i: src/serial_controller.cpp.i
@@ -191,6 +205,7 @@ src/serial_controller.i: src/serial_controller.cpp.i
 # target to preprocess a source file
 src/serial_controller.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ezi_servo_test.dir/build.make CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/serial_port_test.dir/build.make CMakeFiles/serial_port_test.dir/src/serial_controller.cpp.i
 .PHONY : src/serial_controller.cpp.i
 
 src/serial_controller.s: src/serial_controller.cpp.s
@@ -199,7 +214,32 @@ src/serial_controller.s: src/serial_controller.cpp.s
 # target to generate assembly for a file
 src/serial_controller.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ezi_servo_test.dir/build.make CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/serial_port_test.dir/build.make CMakeFiles/serial_port_test.dir/src/serial_controller.cpp.s
 .PHONY : src/serial_controller.cpp.s
+
+src/serial_port_test.o: src/serial_port_test.cpp.o
+.PHONY : src/serial_port_test.o
+
+# target to build an object file
+src/serial_port_test.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/serial_port_test.dir/build.make CMakeFiles/serial_port_test.dir/src/serial_port_test.cpp.o
+.PHONY : src/serial_port_test.cpp.o
+
+src/serial_port_test.i: src/serial_port_test.cpp.i
+.PHONY : src/serial_port_test.i
+
+# target to preprocess a source file
+src/serial_port_test.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/serial_port_test.dir/build.make CMakeFiles/serial_port_test.dir/src/serial_port_test.cpp.i
+.PHONY : src/serial_port_test.cpp.i
+
+src/serial_port_test.s: src/serial_port_test.cpp.s
+.PHONY : src/serial_port_test.s
+
+# target to generate assembly for a file
+src/serial_port_test.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/serial_port_test.dir/build.make CMakeFiles/serial_port_test.dir/src/serial_port_test.cpp.s
+.PHONY : src/serial_port_test.cpp.s
 
 # Help Target
 help:
@@ -210,6 +250,7 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... ezi_servo_test"
+	@echo "... serial_port_test"
 	@echo "... src/DriverConnection.o"
 	@echo "... src/DriverConnection.i"
 	@echo "... src/DriverConnection.s"
@@ -219,6 +260,9 @@ help:
 	@echo "... src/serial_controller.o"
 	@echo "... src/serial_controller.i"
 	@echo "... src/serial_controller.s"
+	@echo "... src/serial_port_test.o"
+	@echo "... src/serial_port_test.i"
+	@echo "... src/serial_port_test.s"
 .PHONY : help
 
 
