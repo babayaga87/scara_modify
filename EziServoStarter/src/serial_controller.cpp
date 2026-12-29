@@ -57,6 +57,23 @@ bool SerialController::openPort(const std::string& device, int baudRate) {
         return false;
     }
 
+    struct termios configured {};
+    if (tcgetattr(fd, &configured) != 0) {
+        std::lock_guard<std::mutex> lk(errMtx_);
+        lastError_ = "baud verification failed: " + std::string(std::strerror(errno));
+        ::close(fd);
+        return false;
+    }
+
+    if (cfgetispeed(&configured) != speed ||
+        cfgetospeed(&configured) != speed) {
+        std::lock_guard<std::mutex> lk(errMtx_);
+        lastError_ = "baud verification failed: requested " +
+                     std::to_string(baudRate) + " bps";
+        ::close(fd);
+        return false;
+    }
+
     {
         std::lock_guard<std::mutex> lk(ioMtx_);
         fd_ = fd;

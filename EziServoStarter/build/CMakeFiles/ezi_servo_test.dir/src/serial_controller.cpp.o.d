@@ -1,7 +1,7 @@
 CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o: \
- /home/y_hang/Scara/EziServoStarter/src/serial_controller.cpp \
+ /home/tgiah/scara_modify/EziServoStarter/src/serial_controller.cpp \
  /usr/include/stdc-predef.h \
- /home/y_hang/Scara/EziServoStarter/include/serial_controller.h \
+ /home/tgiah/scara_modify/EziServoStarter/include/serial_controller.h \
  /usr/include/c++/13/atomic /usr/include/c++/13/bits/atomic_base.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \

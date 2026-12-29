@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/y_hang/Scara/EziServoStarter
+CMAKE_SOURCE_DIR = /home/tgiah/scara_modify/EziServoStarter
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/y_hang/Scara/EziServoStarter/build
+CMAKE_BINARY_DIR = /home/tgiah/scara_modify/EziServoStarter/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/ezi_servo_test.dir/depend.make
@@ -70,46 +70,46 @@ include CMakeFiles/ezi_servo_test.dir/progress.make
 include CMakeFiles/ezi_servo_test.dir/flags.make
 
 CMakeFiles/ezi_servo_test.dir/src/main.cpp.o: CMakeFiles/ezi_servo_test.dir/flags.make
-CMakeFiles/ezi_servo_test.dir/src/main.cpp.o: /home/y_hang/Scara/EziServoStarter/src/main.cpp
+CMakeFiles/ezi_servo_test.dir/src/main.cpp.o: /home/tgiah/scara_modify/EziServoStarter/src/main.cpp
 CMakeFiles/ezi_servo_test.dir/src/main.cpp.o: CMakeFiles/ezi_servo_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/y_hang/Scara/EziServoStarter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/ezi_servo_test.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ezi_servo_test.dir/src/main.cpp.o -MF CMakeFiles/ezi_servo_test.dir/src/main.cpp.o.d -o CMakeFiles/ezi_servo_test.dir/src/main.cpp.o -c /home/y_hang/Scara/EziServoStarter/src/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tgiah/scara_modify/EziServoStarter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/ezi_servo_test.dir/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ezi_servo_test.dir/src/main.cpp.o -MF CMakeFiles/ezi_servo_test.dir/src/main.cpp.o.d -o CMakeFiles/ezi_servo_test.dir/src/main.cpp.o -c /home/tgiah/scara_modify/EziServoStarter/src/main.cpp
 
 CMakeFiles/ezi_servo_test.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ezi_servo_test.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/y_hang/Scara/EziServoStarter/src/main.cpp > CMakeFiles/ezi_servo_test.dir/src/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tgiah/scara_modify/EziServoStarter/src/main.cpp > CMakeFiles/ezi_servo_test.dir/src/main.cpp.i
 
 CMakeFiles/ezi_servo_test.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ezi_servo_test.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/y_hang/Scara/EziServoStarter/src/main.cpp -o CMakeFiles/ezi_servo_test.dir/src/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tgiah/scara_modify/EziServoStarter/src/main.cpp -o CMakeFiles/ezi_servo_test.dir/src/main.cpp.s
 
 CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o: CMakeFiles/ezi_servo_test.dir/flags.make
-CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o: /home/y_hang/Scara/EziServoStarter/src/DriverConnection.cpp
+CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o: /home/tgiah/scara_modify/EziServoStarter/src/DriverConnection.cpp
 CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o: CMakeFiles/ezi_servo_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/y_hang/Scara/EziServoStarter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o -MF CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o.d -o CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o -c /home/y_hang/Scara/EziServoStarter/src/DriverConnection.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tgiah/scara_modify/EziServoStarter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o -MF CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o.d -o CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o -c /home/tgiah/scara_modify/EziServoStarter/src/DriverConnection.cpp
 
 CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/y_hang/Scara/EziServoStarter/src/DriverConnection.cpp > CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tgiah/scara_modify/EziServoStarter/src/DriverConnection.cpp > CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.i
 
 CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/y_hang/Scara/EziServoStarter/src/DriverConnection.cpp -o CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tgiah/scara_modify/EziServoStarter/src/DriverConnection.cpp -o CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.s
 
 CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o: CMakeFiles/ezi_servo_test.dir/flags.make
-CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o: /home/y_hang/Scara/EziServoStarter/src/serial_controller.cpp
+CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o: /home/tgiah/scara_modify/EziServoStarter/src/serial_controller.cpp
 CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o: CMakeFiles/ezi_servo_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/y_hang/Scara/EziServoStarter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o -MF CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o.d -o CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o -c /home/y_hang/Scara/EziServoStarter/src/serial_controller.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tgiah/scara_modify/EziServoStarter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o -MF CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o.d -o CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o -c /home/tgiah/scara_modify/EziServoStarter/src/serial_controller.cpp
 
 CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/y_hang/Scara/EziServoStarter/src/serial_controller.cpp > CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tgiah/scara_modify/EziServoStarter/src/serial_controller.cpp > CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.i
 
 CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/y_hang/Scara/EziServoStarter/src/serial_controller.cpp -o CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tgiah/scara_modify/EziServoStarter/src/serial_controller.cpp -o CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.s
 
 # Object files for target ezi_servo_test
 ezi_servo_test_OBJECTS = \
@@ -124,9 +124,9 @@ ezi_servo_test: CMakeFiles/ezi_servo_test.dir/src/main.cpp.o
 ezi_servo_test: CMakeFiles/ezi_servo_test.dir/src/DriverConnection.cpp.o
 ezi_servo_test: CMakeFiles/ezi_servo_test.dir/src/serial_controller.cpp.o
 ezi_servo_test: CMakeFiles/ezi_servo_test.dir/build.make
-ezi_servo_test: /home/y_hang/Scara/EziServoStarter/lib/libEziMOTIONPlusR.so
+ezi_servo_test: /home/tgiah/scara_modify/EziServoStarter/lib/libEziMOTIONPlusR.so
 ezi_servo_test: CMakeFiles/ezi_servo_test.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/y_hang/Scara/EziServoStarter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable ezi_servo_test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/tgiah/scara_modify/EziServoStarter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable ezi_servo_test"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/ezi_servo_test.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -138,6 +138,6 @@ CMakeFiles/ezi_servo_test.dir/clean:
 .PHONY : CMakeFiles/ezi_servo_test.dir/clean
 
 CMakeFiles/ezi_servo_test.dir/depend:
-	cd /home/y_hang/Scara/EziServoStarter/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/y_hang/Scara/EziServoStarter /home/y_hang/Scara/EziServoStarter /home/y_hang/Scara/EziServoStarter/build /home/y_hang/Scara/EziServoStarter/build /home/y_hang/Scara/EziServoStarter/build/CMakeFiles/ezi_servo_test.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/tgiah/scara_modify/EziServoStarter/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/tgiah/scara_modify/EziServoStarter /home/tgiah/scara_modify/EziServoStarter /home/tgiah/scara_modify/EziServoStarter/build /home/tgiah/scara_modify/EziServoStarter/build /home/tgiah/scara_modify/EziServoStarter/build/CMakeFiles/ezi_servo_test.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/ezi_servo_test.dir/depend
 

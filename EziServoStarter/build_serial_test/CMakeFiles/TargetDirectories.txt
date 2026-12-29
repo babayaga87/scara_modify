@@ -1,0 +1,4 @@
+/home/tgiah/scara_modify/EziServoStarter/build_serial_test/CMakeFiles/ezi_servo_test.dir
+/home/tgiah/scara_modify/EziServoStarter/build_serial_test/CMakeFiles/serial_port_test.dir
+/home/tgiah/scara_modify/EziServoStarter/build_serial_test/CMakeFiles/edit_cache.dir
+/home/tgiah/scara_modify/EziServoStarter/build_serial_test/CMakeFiles/rebuild_cache.dir
